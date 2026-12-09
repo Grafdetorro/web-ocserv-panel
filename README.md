@@ -25,7 +25,7 @@
 ## Установка
 
 ```bash
-git clone https://github.com/Grafdetorro/web-oc-panel.git
+git clone https://github.com/Grafdetorro/web-ocserv-panel.git
 cd web-oc-panel
 sudo bash install.sh
 ```
