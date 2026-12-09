@@ -10,7 +10,6 @@
 ![Главная](docs/screenshots/dashboard.png)
 ![Настройки](docs/screenshots/settings.png)
 ![Страница пользователя](docs/screenshots/user.png)
-![Главная-мобильный режим](docs/screenshots/mobile-dashboard.png)
 
 ## Требования
 
