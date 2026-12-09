@@ -5,7 +5,12 @@
 
 Что умеет: список пользователей и онлайна, учёт трафика и скорости, лимиты и сроки доступа, GeoIP (откуда подключаются), журнал действий, просмотр сканеров, уведомления в Telegram, резервные копии, HTTPS с Let's Encrypt.
 
----
+## Скриншоты
+[img size=medium]docs/screenshots/login.png[/img]
+[img size=medium]docs/screenshots/dashboard.png[/img]
+[img size=medium]docs/screenshots/settings.png[/img]
+[img size=medium]docs/screenshots/user.png[/img]
+[img size=medium]docs/screenshots/mobile-dashboard.png[/img]
 
 ## Требования
 
