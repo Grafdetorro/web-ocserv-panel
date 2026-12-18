@@ -163,14 +163,14 @@ rights of fair use or other equivalent, as provided by copyright law.
 
   You may make, run and propagate covered works that you do not
 convey, without conditions so long as your license otherwise remains
-in force.  You may convey covered works to others for the sole purpose of
-having them make modifications exclusively for you, or provide you with
-facilities for running those works, provided that you comply with the
-terms of this License in conveying all material for which you do not
-control copyright.  Those thus making or running covered works for you
-must do so exclusively on your behalf, under your direction and control,
-on terms that prohibit them from making any copies of your copyrighted
-material outside their relationship with you.
+in force.  You may convey covered works to others for the sole purpose
+of having them make modifications exclusively for you, or provide you
+with facilities for running those works, provided that you comply with
+the terms of this License in conveying all material for which you do not
+control copyright.  Those thus making or running the covered works for
+you must do so exclusively on your behalf, under your direction and
+control, on terms that prohibit them from making any copies of your
+copyrighted material outside their relationship with you.
 
   Conveying under any other circumstances is permitted solely under
 the conditions stated below.  Sublicensing is not allowed; section 10
@@ -209,7 +209,8 @@ and you may offer support or warranty protection for a fee.
 
   You may convey a work based on the Program, or the modifications to
 produce it from the Program, in the form of source code under the
-terms of section 4, provided that you also meet all of these conditions:
+terms of section 4, provided that you also meet all of these
+conditions:
 
     a) The work must carry prominent notices stating that you modified
     it, and giving a relevant date.
@@ -244,7 +245,7 @@ parts of the aggregate.
 
   6. Conveying Non-Source Forms.
 
-  You may convey a work in object code form under the terms of
+  You may convey a covered work in object code form under the terms of
 sections 4 and 5, provided that you also convey the
 machine-readable Corresponding Source under the terms of this License,
 in one of these ways:
@@ -262,7 +263,7 @@ in one of these ways:
     copy of the Corresponding Source for all the software in the
     product that is covered by this License, on a durable physical
     medium customarily used for software interchange, for a price no
-    more than your reasonable cost of physically performing the
+    more than your reasonable cost of physically performing this
     conveying of source, or (2) access to copy the
     Corresponding Source from a network server at no charge.
 
@@ -329,16 +330,10 @@ been installed in ROM).
   The requirement to provide Installation Information does not include a
 requirement to continue to provide support service, warranty, or updates
 for a work that has been modified or installed by the recipient, or for
-the User Product in which it has been modified or installed, or to
-provide, enable, or maintain any communication channel through which
-users may receive updates or notices (including, but not limited to,
-the transmission of firmware updates).  However, if you provide such
-support, warranty, or updates, you must do so in a manner that does not
-infringe the freedoms of the users of the User Product.  No charge may
-be imposed on users for exercising the rights granted under this
-License, and no obligation may be imposed on you to provide the
-Corresponding Source or Installation Information for a work whose
-distribution violates this section.
+the User Product in which it has been modified or installed.  Access to a
+network may be denied when the modification itself materially and
+adversely affects the operation of the network or violates the rules and
+protocols for communication across the network.
 
   Corresponding Source conveyed, and Installation Information provided,
 in accord with this section must be in a format that is publicly
@@ -376,7 +371,7 @@ that material) supplement the terms of this License with terms:
     Notices displayed by works containing it; or
 
     c) Prohibiting misrepresentation of the origin of that material, or
-    requiring modified versions of such material to be marked in
+    requiring that modified versions of such material be marked in
     reasonable ways as different from the original version; or
 
     d) Limiting the use for publicity purposes of names of licensors or
